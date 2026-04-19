@@ -25,7 +25,7 @@ Wszystkie testy uruchamiają się automatycznie z jednego punktu wejścia (Main.
 
 **Opis:** Algorytm dziel-i-zwyciężaj, który iteracyjnie dzieli przedział poszukiwań na pół.
 
-**Metodы:**
+**Metoda:**
 - `search(int[] array, int target)` - wyszukuje element w tablicy
 - `searchLeftmost(int[] array, int target)` - wyszukuje lewy (pierwszy) indeks elementu w przypadku duplikatów
 
@@ -169,7 +169,7 @@ Wnioski:
 
 ---
 
-## Autor
+## Autor: Tomurek
 Projekt testów algorytmów wyszukiwania - przedmiot ASD Sem 4
 
 **Data:** Kwiecień 2026
